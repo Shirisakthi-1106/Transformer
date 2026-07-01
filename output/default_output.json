@@ -1,0 +1,126 @@
+[
+  {
+    "candidate_id": "799e48ae-2040-4cf6-a47f-758c91a81556",
+    "full_name": "Sakthi Vignesh",
+    "emails": [
+      "sakthi.vignesh@gmail.com",
+      "sakthi.recruit@gmail.com"
+    ],
+    "phones": [
+      "+919876543210"
+    ],
+    "location": null,
+    "links": {
+      "github": null,
+      "portfolio": null,
+      "other": []
+    },
+    "headline": "Software Engineer Applicant",
+    "years_experience": null,
+    "skills": [
+      {
+        "name": "Python",
+        "confidence": 0.85,
+        "sources": [
+          "resume",
+          "recruiter_notes"
+        ]
+      },
+      {
+        "name": "JavaScript",
+        "confidence": 0.8,
+        "sources": [
+          "resume"
+        ]
+      },
+      {
+        "name": "React",
+        "confidence": 0.8,
+        "sources": [
+          "resume"
+        ]
+      },
+      {
+        "name": "SQL",
+        "confidence": 0.8,
+        "sources": [
+          "resume"
+        ]
+      },
+      {
+        "name": "AWS",
+        "confidence": 0.8,
+        "sources": [
+          "resume"
+        ]
+      },
+      {
+        "name": "Docker",
+        "confidence": 0.8,
+        "sources": [
+          "resume"
+        ]
+      }
+    ],
+    "experience": [],
+    "education": [],
+    "provenance": [
+      {
+        "field": "full_name",
+        "source": "resume",
+        "method": "heuristic:first_line"
+      },
+      {
+        "field": "headline",
+        "source": "recruiter_csv",
+        "method": "direct"
+      },
+      {
+        "field": "emails",
+        "source": "resume",
+        "method": "regex:email"
+      },
+      {
+        "field": "emails",
+        "source": "recruiter_csv",
+        "method": "regex:email"
+      },
+      {
+        "field": "phones",
+        "source": "recruiter_csv",
+        "method": "regex:phone"
+      },
+      {
+        "field": "skills",
+        "source": "resume",
+        "method": "merged"
+      },
+      {
+        "field": "skills",
+        "source": "resume",
+        "method": "merged"
+      },
+      {
+        "field": "skills",
+        "source": "resume",
+        "method": "merged"
+      },
+      {
+        "field": "skills",
+        "source": "resume",
+        "method": "merged"
+      },
+      {
+        "field": "skills",
+        "source": "resume",
+        "method": "merged"
+      },
+      {
+        "field": "skills",
+        "source": "resume",
+        "method": "merged"
+      }
+    ],
+    "overall_confidence": 0.65
+  }
+]

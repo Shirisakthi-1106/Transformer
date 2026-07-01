@@ -1,0 +1,16 @@
+[
+  {
+    "full_name": "Sakthi Vignesh",
+    "primary_email": "sakthi.vignesh@gmail.com",
+    "phone": "+919876543210",
+    "skills": [
+      "Python",
+      "JavaScript",
+      "React",
+      "SQL",
+      "AWS",
+      "Docker"
+    ],
+    "overall_confidence": 0.65
+  }
+]
